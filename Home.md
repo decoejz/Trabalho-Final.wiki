@@ -1,3 +1,4 @@
 Caronas INSPER!
 
-Um aplicativo que combina pessoas de acordo com sua necessidade, se tem alguém que precisa de carona e alguém que esta fornecendo, o programa junta os dois e manda um aviso para cada um falando da carona.
+É um aplicativo de caronas!
+Um aplicativo que quando o usuário entra ele deve fazer login. Caso não tenha um login, ele deverá se cadastrar. Ao se cadastrar e fazer login, o usuário será direcionado para uma página onde poderá escolher entre pedir carona, oferecer carona ou alterar/checar informações de seu perfil. Ao pedir/oferecer carona, uma outra página aparecerá, contendo perguntas como quantas pessoas a pessoa pode levar (caso seja o motorista), o bairro de saída e o bairro de chegada. Feito isso, o aplicativo vai procurar alguém que esteja no mesmo local de sai e irá para o mesmo local de chegada, e assim ambos (carona e motorista) serão avisados e terão sua carona garantida.
