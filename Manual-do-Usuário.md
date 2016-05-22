@@ -1,4 +1,4 @@
-# ### Passo-a-passo para usar o aplicativo de caronas:
+# Passo-a-passo para usar o aplicativo de caronas:
 
 ### 1.0 Página Inicial
 
