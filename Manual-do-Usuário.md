@@ -2,22 +2,22 @@
 
 ## 1.0 Página Inicial
 
-Ao iniciar o aplicativo abrirá uma página inicial com quatro opções: 'Login', 'Cadastrar-se', 'Sobre', 'Contato'.
+Ao iniciar, o aplicativo abrirá uma página inicial com quatro opções: "Login", "Cadastrar-se", "Sobre", "Contato".
 
-### 1.1 Abrindo a página 'Sobre'.
+### 1.1 Abrindo a página "Sobre".
 
 1.1.1 Abrirá uma página com as informações do projeto e sobre seus criadores.
 
-### 1.2 Abrindo a página 'Contato'.
+### 1.2 Abrindo a página "Contato".
 
 1.2.1 Abrirá uma página com um breve texto e dois campos de preenchimento. O primeiro pede o e-mail do usuário e o segundo sua mensagem. Basta preencher os dois e clicar em "Enviar" que um e-mail com a mensagem chegará para o Caronas Insper.
 
-### 1.3 Abrindo a página 'Cadastrar-se'.
+### 1.3 Abrindo a página "Cadastrar-se".
 
 1.3.1 Abrirá uma página com as informações de cadastro, basta preencher o que se pede com informações verdadeiras. Ao final, basta clicar "Confirmar" para que o cadastro seja registrado no nosso banco de dados (FireBase).
 
 
-### 1.4 Abrindo a página 'Login'.
+### 1.4 Abrindo a página "Login".
 
 1.4.1 Abrirá uma página requisitando um nome de usuário e a senha. Ao preencher os campos corretamente, o servidor verificará se as informações estão corretas, levando o usuário para a página principal.
 
