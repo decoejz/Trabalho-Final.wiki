@@ -1,4 +1,5 @@
 Caronas INSPER!
 
 É um aplicativo de caronas!
-Um aplicativo que quando o usuário entra ele deve fazer login. Caso não tenha um login, ele deverá se cadastrar. Ao se cadastrar e fazer login, o usuário será direcionado para uma página onde poderá escolher entre pedir carona, oferecer carona ou alterar/checar informações de seu perfil. Ao pedir/oferecer carona, uma outra página aparecerá, contendo perguntas como quantas pessoas a pessoa pode levar (caso seja o motorista), o bairro de saída e o bairro de chegada. Feito isso, o aplicativo vai procurar alguém que esteja no mesmo local de sai e irá para o mesmo local de chegada, e assim ambos (carona e motorista) serão avisados e terão sua carona garantida.
+
+O aplicativo permite que usuários se cadastrem e peçam ou ofereçam caronas para colegas da faculdade. Para conectar os usuários, nosso código busca ofertas e pedidos com que tenham os mesmos argumentos (Local de Saída, Local de Destino, Data, Horário e Lugares Necessários/Disponíveis. O Programa permite também que o usuário cancele seu pedido/oferta caso ocorra algum imprevisto. Caso realize que seus dados cadastrais estão incorretos, o usuário pode alterá-los também.
