@@ -1,3 +1,4 @@
-Para fazer o aplicativo, a primeira iteração será usada para base de dados um arquivo de texto, e depois, para outras iterações será procurado outras formas de armazenamento de dados.
+Caronas INSPER!
 
-A interface gráfica que será usada, será o tkinter para o programa inteiro. A troca de página será feita através de frames, que é uma função do tkinter.
+É um aplicativo de caronas!
+Um aplicativo que quando o usuário entra ele deve fazer login. Caso não tenha um login, ele deverá se cadastrar. Ao se cadastrar e fazer login, o usuário será direcionado para uma página onde poderá escolher entre pedir carona, oferecer carona ou alterar/checar informações de seu perfil. Ao pedir/oferecer carona, uma outra página aparecerá, contendo perguntas como quantas pessoas a pessoa pode levar (caso seja o motorista), o bairro de saída e o bairro de chegada. Feito isso, o aplicativo vai procurar alguém que esteja no mesmo local de sai e irá para o mesmo local de chegada, e assim ambos (carona e motorista) serão avisados e terão sua carona garantida.
