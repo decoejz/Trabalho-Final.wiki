@@ -4,22 +4,26 @@
 
 Ao iniciar, o aplicativo abrirá uma página inicial com quatro opções: "Login", "Cadastrar-se", "Sobre", "Contato".
 
-#### 1.1 Abrindo a página "Sobre".
+#### 1.1 Abrindo a página "Login".
 
-1.1.1 Abrirá uma página com as informações do projeto e sobre seus criadores.
+1.1.1 Abre uma página requisitando um nome de usuário e a senha. Ao preencher os campos, o programa verifica no servidor de armazenamento (firebase) se as informações estão corretas, levando o usuário para a página principal. Caso um dos dois esteja errado, uma mensagem de erro informa isto ao usuário. 
 
-#### 1.2 Abrindo a página "Contato".
+#### 1.2 Abrindo a página "Cadastrar-se".
 
-1.2.1 Abrirá uma página com um breve texto e dois campos de preenchimento. O primeiro pede o e-mail do usuário e o segundo sua mensagem. Basta preencher os dois e clicar em "Enviar" que um e-mail com a mensagem chegará para o Caronas Insper.
-
-#### 1.3 Abrindo a página "Cadastrar-se".
-
-1.3.1 Abrirá uma página com as informações de cadastro, basta preencher o que se pede com informações verdadeiras. Ao final, basta clicar "Confirmar" para que o cadastro seja registrado no nosso banco de dados (FireBase).
+1.2.1 Abre uma página com 6 campos para preenchimento de informações pessoais. Ao finalizar o preenchimento e verificar as informações, basta clicar "Confirmar".  Caso algum dos campos seja deixado em branco uma mensagem de erro aparece e deve-se preencher o campo para prosseguir. O mesmo ocorre caso o campo "Senha" difira do campo "Confirma Senha".  Caso tudo esteja correto, o cadastro é registrado no nosso banco de dados (FireBase) e o usuário volta para a página inicial
 
 
-### 1.4 Abrindo a página "Login".
+#### 1.3 Abrindo a página "Sobre".
 
-1.4.1 Abrirá uma página requisitando um nome de usuário e a senha. Ao preencher os campos corretamente, o programa verificará no servidor de armazenamento (firebase) se as informações estão corretas, levando o usuário para a página principal.
+1.3.1 Abre uma página com uma breve descrição do projeto e uma apresentação de seus criadores.
+
+#### 1.4 Abrindo a página "Contato".
+
+1.4.1 Abre uma página com um breve texto e dois campos de preenchimento. O primeiro pede o e-mail do usuário e o segundo sua mensagem. Basta preencher os dois e clicar em "Enviar" que um e-mail com a mensagem chegará para o Caronas Insper.
+
+
+
+
 
 ## 2.0 Página Principal
 
@@ -27,11 +31,11 @@ A página inicial possui seis opções: "Pedir Carona", "Agendar Carona", "Remov
 
 ### 2.1 Abrindo a página "Pedir Carona".
 
-2.1.1 Abrirá uma página requisitando informações sobre o pedido da carona (Dia, Horário, Partida, Destino e Lugares Necessários). Ao clicar em "Confirmar", o servidor verificará se algum usuário possui uma oferta de carona com informações iguais às inseridas, caso contrário, apenas registrará o pedido até que uma oferta apareça.
+2.1.1 Abre uma página requisitando informações sobre o pedido da carona (Dia, Horário, Partida, Destino e Lugares Necessários). Ao clicar em "Confirmar", o servidor verificará se algum usuário possui uma oferta de carona com informações iguais às inseridas, caso contrário, apenas registrará o pedido até que uma oferta apareça.
 
 ### 2.2 Abrindo a página "Agendar Carona".
 
-2.2.1 Abrirá uma página requisitando informações sobre o agendamento da carona (Dia, Horário, Partida, Destino e Lugares Disponíveis). Ao clicar em "Confirmar", o servidor verificará se algum usuário possui um pedido de carona com informações iguais às inseridas, caso contrário, apenas registrará a oferta até que um pedido apareça.
+2.2.1 Abre uma página requisitando informações sobre o agendamento da carona (Dia, Horário, Partida, Destino e Lugares Disponíveis). Ao clicar em "Confirmar", o servidor verificará se algum usuário possui um pedido de carona com informações iguais às inseridas, caso contrário, apenas registrará a oferta até que um pedido apareça.
 
 ### 2.3 Botão "Remover Pedido".
 
