@@ -2,7 +2,7 @@
 
 ## 1.0 Página Inicial
 
-![](http://imgur.com/pLLb8Nh)
+![inicial](http://imgur.com/pLLb8Nh)
 
 Ao iniciar, o aplicativo abrirá uma página inicial com quatro opções: "Login", "Cadastrar-se", "Sobre", "Contato".
 
